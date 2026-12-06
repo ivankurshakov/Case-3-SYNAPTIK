@@ -1,0 +1,6 @@
+{
+  "original_20_archive_pattern_counts_unchanged": true,
+  "independently_checked_source_examples": 67,
+  "sampling": "First example of every pattern plus 50 examples selected with seed 20261122",
+  "passed": true
+}

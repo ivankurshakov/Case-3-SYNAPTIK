@@ -1,0 +1,439 @@
+{
+  "source": "https://disk.yandex.ru/d/UYuFNCrHvWR3DQ",
+  "cutoff_rule": "Последняя дата создания заказа; консервативная граница для семидневного окна",
+  "orders_cutoff": "2026-09-29 11:42:30.500979",
+  "quality": {
+    "users": 1844880,
+    "guest_users": 1176913,
+    "client_users": 667962,
+    "admin_users": 5,
+    "orders": 136006,
+    "order_users": 41240,
+    "paid_orders": 69942,
+    "subscriptions": 69968,
+    "subscription_users": 29046,
+    "transactions": 124863,
+    "devices": 2381480,
+    "device_missing_user_id": 265971,
+    "device_missing_identifier": 1379292,
+    "orders_missing_user": 0,
+    "subscriptions_missing_order": 0,
+    "paid_orders_without_subscription": 3,
+    "transactions_missing_order": 0,
+    "paid_orders_without_completed_transaction": 256,
+    "negative_registration_lag_users": 4420,
+    "registration_lag_less_than_minus3h": 3,
+    "connection_rows": 1317322,
+    "connection_users": 94319,
+    "connection_without_sub_ref": 1288742,
+    "connection_unknown_sub_ref": 0,
+    "connection_missing_user": 0
+  },
+  "header_detected": {
+    "users.csv": false,
+    "orders.csv": false,
+    "subscribe.csv": false,
+    "transactions.csv": false,
+    "devices.csv": false,
+    "product.csv": false,
+    "product_trial.csv": false,
+    "payment_providers.csv": false,
+    "user_connection_logs_02_26.csv": true
+  },
+  "used_tables": [
+    "devices.csv",
+    "orders.csv",
+    "payment_providers.csv",
+    "product.csv",
+    "product_trial.csv",
+    "subscribe.csv",
+    "transactions.csv",
+    "user_connection_logs_02_26.csv",
+    "users.csv"
+  ],
+  "order_status_counts": {
+    "paid": 69942,
+    "failed": 53929,
+    "pending": 12135
+  },
+  "product_names": [
+    {
+      "id": 4,
+      "name": "Diamond",
+      "amount": 21.99,
+      "currency": "USD"
+    },
+    {
+      "id": 1,
+      "name": "Basic",
+      "amount": 0.0,
+      "currency": "USD"
+    },
+    {
+      "id": 2,
+      "name": "Silver",
+      "amount": 8.99,
+      "currency": "USD"
+    },
+    {
+      "id": 3,
+      "name": "Gold",
+      "amount": 12.49,
+      "currency": "USD"
+    },
+    {
+      "id": 5,
+      "name": "Lite",
+      "amount": 4.49,
+      "currency": "USD"
+    }
+  ],
+  "trial_configuration_snapshot": [
+    {
+      "id": 1,
+      "product_id": 5,
+      "amount": 1.0,
+      "currency": "USD",
+      "duration": 72,
+      "enabled": "t",
+      "duration_days": 3
+    }
+  ],
+  "full_buyers": 19417,
+  "trial_buyers": 22193,
+  "purchase_paths": [
+    {
+      "Path": "no_trial_order",
+      "Users": 6829,
+      "ShareOfFullBuyers": 0.3517021167018592
+    },
+    {
+      "Path": "trial_before_first_full",
+      "Users": 12431,
+      "ShareOfFullBuyers": 0.6402121851985374
+    },
+    {
+      "Path": "trial_not_before_first_full",
+      "Users": 157,
+      "ShareOfFullBuyers": 0.00808569809960344
+    }
+  ],
+  "repeat_paid_trial_users": 5,
+  "repeat_paid_trial_examples": [
+    {
+      "UserKey": "c8cae7d81b21ec",
+      "TrialOrders": 2,
+      "First": "2025-08-16 03:53:09.991587",
+      "Last": "2025-08-16 03:54:08.824643",
+      "CompletedTransactions": 2,
+      "SubscriptionOrders": 2
+    },
+    {
+      "UserKey": "1738fe44ac8b63",
+      "TrialOrders": 2,
+      "First": "2025-08-20 16:22:47.819333",
+      "Last": "2025-09-17 14:45:09.882337",
+      "CompletedTransactions": 2,
+      "SubscriptionOrders": 2
+    },
+    {
+      "UserKey": "d08f9a60db60da",
+      "TrialOrders": 2,
+      "First": "2025-11-30 15:01:57.685589",
+      "Last": "2025-11-30 15:02:52.066565",
+      "CompletedTransactions": 2,
+      "SubscriptionOrders": 2
+    },
+    {
+      "UserKey": "a199d040297ecb",
+      "TrialOrders": 2,
+      "First": "2026-02-24 20:32:21.733196",
+      "Last": "2026-02-24 20:43:42.113950",
+      "CompletedTransactions": 2,
+      "SubscriptionOrders": 2
+    },
+    {
+      "UserKey": "cb44e22aff4770",
+      "TrialOrders": 2,
+      "First": "2025-12-17 15:15:32.001204",
+      "Last": "2025-12-17 15:16:18.167370",
+      "CompletedTransactions": 2,
+      "SubscriptionOrders": 2
+    }
+  ],
+  "repeat_paid_trial_within60s_users": 3,
+  "repeat_paid_trial_within12m_users": 4,
+  "no_trial_order_and_no_trial_marker_buyers": 6828,
+  "prior_trial_buyers": 12431,
+  "prior_trial_gap_days_quantiles": {
+    "0.1": 3.0004796002314813,
+    "0.25": 3.0007189730497683,
+    "0.5": 3.0011126362731484,
+    "0.75": 3.0034570074826386,
+    "0.9": 5.109272058101852,
+    "0.95": 11.791105888194444
+  },
+  "full_before_72h_users": 273,
+  "trial_eligible_without_prior_full": 22036,
+  "trial_mature7_users": 21318,
+  "trial_converted7_users": 11277,
+  "trial_conversion7": 0.528989586265128,
+  "failed_first_order_users": 16775,
+  "failed_first_paid_later_users": 4940,
+  "failed_first_mature7_users": 16130,
+  "failed_first_recovered7_users": 4180,
+  "failed_first_recovery7": 0.25914445133292,
+  "positive_registration_gap_days_quantiles": {
+    "0.25": 2.876766807951389,
+    "0.5": 3.207450439953704,
+    "0.75": 21.706219808796295,
+    "0.9": 89.53412389056481,
+    "0.95": 151.09386127299535
+  },
+  "distinct_nonempty_identity_groups": 66336,
+  "identity_groups_multiple_users": 8888,
+  "identity_max_users": 104880,
+  "identity_max_group_trial_users": 3442,
+  "trial_users_with_identity": 22036,
+  "paid_order_update_delay_seconds_quantiles": {
+    "0.5": 22.837708499999998,
+    "0.9": 119.90093980000002,
+    "0.95": 179.74412759999993,
+    "0.99": 381.52353931999926
+  },
+  "paid_order_update_delay_over1h": 15,
+  "incidents": {
+    "archives": 926,
+    "expected_archives": 926,
+    "errors": 0,
+    "all_members": 62550,
+    "all_lines": 469084186,
+    "app_files": 59750,
+    "app_lines": 129528826,
+    "unique_members": 47477,
+    "duplicate_members": 15073,
+    "unique_lines": 422788191,
+    "replacement_chars": 542789,
+    "pattern_counts": {
+      "dns_lookup_failure": {
+        "incidents": 693,
+        "matches": 1832697
+      },
+      "websocket_401": {
+        "incidents": 373,
+        "matches": 20166
+      },
+      "http_401_received": {
+        "incidents": 855,
+        "matches": 250710
+      },
+      "refresh_success": {
+        "incidents": 853,
+        "matches": 137732
+      },
+      "request_retry_success": {
+        "incidents": 852,
+        "matches": 245863
+      },
+      "push_unavailable": {
+        "incidents": 901,
+        "matches": 72428
+      },
+      "push_no_gms_hms": {
+        "incidents": 28,
+        "matches": 327
+      },
+      "push_init_timeout": {
+        "incidents": 613,
+        "matches": 12752
+      },
+      "server_config_400": {
+        "incidents": 725,
+        "matches": 5678
+      },
+      "network_timeout": {
+        "incidents": 689,
+        "matches": 212944
+      },
+      "connection_refused": {
+        "incidents": 98,
+        "matches": 20792
+      },
+      "network_unreachable": {
+        "incidents": 114,
+        "matches": 2384
+      },
+      "tls_failure": {
+        "incidents": 0,
+        "matches": 0
+      },
+      "connection_reset": {
+        "incidents": 586,
+        "matches": 40771
+      },
+      "deadline_exceeded": {
+        "incidents": 10,
+        "matches": 426309
+      },
+      "android_native_library": {
+        "incidents": 0,
+        "matches": 0
+      },
+      "traffic_measurement_candidate": {
+        "incidents": 0,
+        "matches": 0
+      }
+    },
+    "recovered_401_events": 137928,
+    "recovered_401_incidents": 852,
+    "dns_burst_incidents": 516
+  },
+  "checks": {
+    "user_primary_key_unique": true,
+    "order_primary_key_unique": true,
+    "subscription_primary_key_unique": true,
+    "transaction_primary_key_unique": true,
+    "purchase_paths_reconcile": true,
+    "full_input_hashes_verified": true,
+    "mature_7day_denominators_used": true
+  },
+  "extended": {
+    "source_files": 77,
+    "tables": 41,
+    "total_table_rows": 40340144,
+    "malformed_rows": 0,
+    "all_connection_events": 23091376,
+    "all_connection_users": 1292491,
+    "observed_usage": {
+      "full_buyers": 19417,
+      "with_any_no_sub_connection": 10028,
+      "with_no_sub_connection_before_full": 5664,
+      "days_quantiles": {
+        "0.25": 2.9719925142968746,
+        "0.5": 9.357034567193288,
+        "0.75": 38.779323020381945,
+        "0.9": 97.57430642532975
+      },
+      "note": "Only observed connection without subscription reference; left-truncated history, not proven free-plan start"
+    },
+    "advertising": {
+      "rows": 7552651,
+      "users": 414504,
+      "unknown_user_rows": 0,
+      "events_per_user_quantiles": {
+        "0.5": 3.0,
+        "0.9": 37.0,
+        "0.99": 258.96999999997206
+      },
+      "max_events_per_user": 8066,
+      "full_buyers_with_ad_history": 4913
+    },
+    "session_identity": {
+      "rows": 3053671,
+      "distinct_device_ids": 2113775,
+      "device_ids_multiple_users": 0,
+      "device_ids_multiple_trial_users": 0,
+      "max_users_per_device_id": 1,
+      "unknown_device_rows": 190
+    },
+    "configuration_traffic_keys": {
+      "ads.showRewardedAdLimit": 250
+    },
+    "configuration_invalid_json": 0,
+    "available_metrics": [
+      {
+        "metric_name": "arppu",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.059589",
+        "Last": "2026-03-19 03:00:00.048815"
+      },
+      {
+        "metric_name": "arpu",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.130945",
+        "Last": "2026-03-19 03:00:00.448562"
+      },
+      {
+        "metric_name": "churned_mrr",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.164083",
+        "Last": "2026-03-19 03:00:00.594559"
+      },
+      {
+        "metric_name": "churned_paying_users_monthly",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.168889",
+        "Last": "2026-03-19 03:00:00.629589"
+      },
+      {
+        "metric_name": "expansion_mrr",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.155926",
+        "Last": "2026-03-19 03:00:00.552605"
+      },
+      {
+        "metric_name": "ltv_simple",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.210436",
+        "Last": "2026-03-19 03:00:09.047826"
+      },
+      {
+        "metric_name": "mrr",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.149563",
+        "Last": "2026-03-19 03:00:00.494571"
+      },
+      {
+        "metric_name": "mrr_growth",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.151537",
+        "Last": "2026-03-19 03:00:00.503538"
+      },
+      {
+        "metric_name": "new_mrr",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.15425",
+        "Last": "2026-03-19 03:00:00.519564"
+      },
+      {
+        "metric_name": "reactivation_mrr",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.159703",
+        "Last": "2026-03-19 03:00:00.566575"
+      },
+      {
+        "metric_name": "retention_rate_monthly",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.20819",
+        "Last": "2026-03-19 03:00:09.045878"
+      },
+      {
+        "metric_name": "subscription_churn_monthly",
+        "Rows": 81,
+        "First": "2025-12-29 17:44:42.13767",
+        "Last": "2026-03-19 03:00:00.474566"
+      },
+      {
+        "metric_name": "user_churn_rate_monthly",
+        "Rows": 67,
+        "First": "2026-01-12 16:40:31.248222",
+        "Last": "2026-03-19 03:00:13.471853"
+      }
+    ]
+  },
+  "traffic_counters": {
+    "incidents": 219,
+    "files": 259,
+    "unique_files": 238,
+    "observations": 91550,
+    "unique_file_observations": 76365,
+    "files_with_value_decreases": 152,
+    "value_decreases": 508,
+    "rows_with_explicit_units": 0,
+    "minimum": 0.0,
+    "maximum": 1023.8779296875,
+    "conclusion": "Local display-counter messages exist; units, reset/unit-switch rules, tariff and continuous user-day/month coverage are not established. Do not sum sampled cumulative display values or infer optimal quotas.",
+    "rows_with_account_field": 0,
+    "rows_with_tariff_field": 0
+  }
+}

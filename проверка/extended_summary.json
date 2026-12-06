@@ -1,0 +1,124 @@
+{
+  "source_files": 77,
+  "tables": 41,
+  "total_table_rows": 40340144,
+  "malformed_rows": 0,
+  "all_connection_events": 23091376,
+  "all_connection_users": 1292491,
+  "observed_usage": {
+    "full_buyers": 19417,
+    "with_any_no_sub_connection": 10028,
+    "with_no_sub_connection_before_full": 5664,
+    "days_quantiles": {
+      "0.25": 2.9719925142968746,
+      "0.5": 9.357034567193288,
+      "0.75": 38.779323020381945,
+      "0.9": 97.57430642532975
+    },
+    "note": "Only observed connection without subscription reference; left-truncated history, not proven free-plan start"
+  },
+  "advertising": {
+    "rows": 7552651,
+    "users": 414504,
+    "unknown_user_rows": 0,
+    "events_per_user_quantiles": {
+      "0.5": 3.0,
+      "0.9": 37.0,
+      "0.99": 258.96999999997206
+    },
+    "max_events_per_user": 8066,
+    "full_buyers_with_ad_history": 4913
+  },
+  "session_identity": {
+    "rows": 3053671,
+    "distinct_device_ids": 2113775,
+    "device_ids_multiple_users": 0,
+    "device_ids_multiple_trial_users": 0,
+    "max_users_per_device_id": 1,
+    "unknown_device_rows": 190
+  },
+  "configuration_traffic_keys": {
+    "ads.showRewardedAdLimit": 250
+  },
+  "configuration_invalid_json": 0,
+  "available_metrics": [
+    {
+      "metric_name": "arppu",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.059589",
+      "Last": "2026-03-19 03:00:00.048815"
+    },
+    {
+      "metric_name": "arpu",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.130945",
+      "Last": "2026-03-19 03:00:00.448562"
+    },
+    {
+      "metric_name": "churned_mrr",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.164083",
+      "Last": "2026-03-19 03:00:00.594559"
+    },
+    {
+      "metric_name": "churned_paying_users_monthly",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.168889",
+      "Last": "2026-03-19 03:00:00.629589"
+    },
+    {
+      "metric_name": "expansion_mrr",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.155926",
+      "Last": "2026-03-19 03:00:00.552605"
+    },
+    {
+      "metric_name": "ltv_simple",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.210436",
+      "Last": "2026-03-19 03:00:09.047826"
+    },
+    {
+      "metric_name": "mrr",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.149563",
+      "Last": "2026-03-19 03:00:00.494571"
+    },
+    {
+      "metric_name": "mrr_growth",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.151537",
+      "Last": "2026-03-19 03:00:00.503538"
+    },
+    {
+      "metric_name": "new_mrr",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.15425",
+      "Last": "2026-03-19 03:00:00.519564"
+    },
+    {
+      "metric_name": "reactivation_mrr",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.159703",
+      "Last": "2026-03-19 03:00:00.566575"
+    },
+    {
+      "metric_name": "retention_rate_monthly",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.20819",
+      "Last": "2026-03-19 03:00:09.045878"
+    },
+    {
+      "metric_name": "subscription_churn_monthly",
+      "Rows": 81,
+      "First": "2025-12-29 17:44:42.13767",
+      "Last": "2026-03-19 03:00:00.474566"
+    },
+    {
+      "metric_name": "user_churn_rate_monthly",
+      "Rows": 67,
+      "First": "2026-01-12 16:40:31.248222",
+      "Last": "2026-03-19 03:00:13.471853"
+    }
+  ]
+}

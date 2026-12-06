@@ -1,0 +1,86 @@
+{
+  "archives": 926,
+  "expected_archives": 926,
+  "errors": 0,
+  "all_members": 62550,
+  "all_lines": 469084186,
+  "app_files": 59750,
+  "app_lines": 129528826,
+  "unique_members": 47477,
+  "duplicate_members": 15073,
+  "unique_lines": 422788191,
+  "replacement_chars": 542789,
+  "pattern_counts": {
+    "dns_lookup_failure": {
+      "incidents": 693,
+      "matches": 1832697
+    },
+    "websocket_401": {
+      "incidents": 373,
+      "matches": 20166
+    },
+    "http_401_received": {
+      "incidents": 855,
+      "matches": 250710
+    },
+    "refresh_success": {
+      "incidents": 853,
+      "matches": 137732
+    },
+    "request_retry_success": {
+      "incidents": 852,
+      "matches": 245863
+    },
+    "push_unavailable": {
+      "incidents": 901,
+      "matches": 72428
+    },
+    "push_no_gms_hms": {
+      "incidents": 28,
+      "matches": 327
+    },
+    "push_init_timeout": {
+      "incidents": 613,
+      "matches": 12752
+    },
+    "server_config_400": {
+      "incidents": 725,
+      "matches": 5678
+    },
+    "network_timeout": {
+      "incidents": 689,
+      "matches": 212944
+    },
+    "connection_refused": {
+      "incidents": 98,
+      "matches": 20792
+    },
+    "network_unreachable": {
+      "incidents": 114,
+      "matches": 2384
+    },
+    "tls_failure": {
+      "incidents": 0,
+      "matches": 0
+    },
+    "connection_reset": {
+      "incidents": 586,
+      "matches": 40771
+    },
+    "deadline_exceeded": {
+      "incidents": 10,
+      "matches": 426309
+    },
+    "android_native_library": {
+      "incidents": 0,
+      "matches": 0
+    },
+    "traffic_measurement_candidate": {
+      "incidents": 0,
+      "matches": 0
+    }
+  },
+  "recovered_401_events": 137928,
+  "recovered_401_incidents": 852,
+  "dns_burst_incidents": 516
+}

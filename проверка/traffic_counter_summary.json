@@ -1,0 +1,15 @@
+{
+  "incidents": 219,
+  "files": 259,
+  "unique_files": 238,
+  "observations": 91550,
+  "unique_file_observations": 76365,
+  "files_with_value_decreases": 152,
+  "value_decreases": 508,
+  "rows_with_explicit_units": 0,
+  "minimum": 0.0,
+  "maximum": 1023.8779296875,
+  "conclusion": "Local display-counter messages exist; units, reset/unit-switch rules, tariff and continuous user-day/month coverage are not established. Do not sum sampled cumulative display values or infer optimal quotas.",
+  "rows_with_account_field": 0,
+  "rows_with_tariff_field": 0
+}
